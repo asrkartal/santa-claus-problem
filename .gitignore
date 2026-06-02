@@ -1,0 +1,11 @@
+# Executables
+santa_claus_simulation
+santa_claus_simulation.exe
+
+# Object files
+*.o
+
+# IDEs/Editor folders
+.vscode/
+.idea/
+.DS_Store
