@@ -82,8 +82,3 @@ make clean
 >> Santa: Done helping elves. (Round 1/5)
 ...
 ```
-
----
-
-## 📝 License
-This project was implemented for educational purposes. Feel free to use and adapt!
